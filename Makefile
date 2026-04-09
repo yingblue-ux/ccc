@@ -3,7 +3,6 @@ SRC_DIR = src
 OBJ_DIR = obj
 BIN_DIR = bin
 
-
 CPP_SOURCES := $(wildcard $(SRC_DIR)/*.c)
 OBJ_SOURCES := $(addprefix $(OBJ_DIR)/, $(notdir $(patsubst %.c, %.o, $(CPP_SOURCES))))
 
