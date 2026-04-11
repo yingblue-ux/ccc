@@ -16,3 +16,11 @@ void insert_array(int array_1[], int *size, int position, int value) {
     array_1[position] = value;
     *size = *size + 1;
 }
+
+void remove_array(int array_1[], int *size, int position) {
+    for (int i = position; i < *size; i++) {
+        array_1[i] = array_1[i + 1];
+    }
+
+    *size = *size - 1;
+}
